@@ -1,0 +1,34 @@
+{
+  "title": "GlucoTwin: open evaluation harness and Bergman–neural hybrid glucose forecasting code",
+  "description": "Open-source OhioT1DM evaluation harness and hybrid physiological–neural glucose forecaster (Bergman minimal-model prior + Temporal Fusion Transformer residual). Includes Dockerized benchmark (run_all.py), baselines (AR/SVR/Transformer/TFT), ablations, and JSON-linked metrics. Official OhioT1DM XML is not redistributed; obtain it under the steward Data Use Agreement.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "type 1 diabetes",
+    "continuous glucose monitoring",
+    "OhioT1DM",
+    "digital twin",
+    "Temporal Fusion Transformer",
+    "Bergman minimal model",
+    "glucose forecasting",
+    "reproducible research"
+  ],
+  "creators": [
+    {"name": "Hossain, Md Rana", "affiliation": "Maharishi International University", "orcid": "0009-0005-5996-719X"},
+    {"name": "Ghosh, Tushar Kumar", "affiliation": "Maharishi International University", "orcid": "0009-0005-5119-1999"},
+    {"name": "Rone, Ponchanon Datta", "affiliation": "Maharishi International University", "orcid": "0009-0006-6139-6928"},
+    {"name": "Tanvir, Farhan", "affiliation": "University of Michigan–Dearborn", "orcid": "0009-0000-7321-8850"},
+    {"name": "Khan, Md Rezaul Karim", "affiliation": "Maharishi International University", "orcid": "0009-0007-3034-9624"},
+    {"name": "Sarkar, Sanjiv Kumar", "affiliation": "Maharishi International University", "orcid": "0009-0007-7524-1959"},
+    {"name": "Masum, Md", "affiliation": "Maharishi International University"},
+    {"name": "Mahboob, Tanvir Zobair", "affiliation": "Maharishi International University", "orcid": "0009-0009-8989-5771"}
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ranasl62/gluco-twin",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
